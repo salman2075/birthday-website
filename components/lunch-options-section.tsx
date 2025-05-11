@@ -19,12 +19,12 @@ export default function LunchOptionsSection({ onChoiceSelected, selectedChoice }
   const lunchOptions = [
     {
       name: "Vivek Hotel",
-      description: "Fresh and authentic Japanese cuisine",
+      description: "This is Good was great before",
       image: "/icons/Vivek.png?height=200&width=300",
     },
     {
       name: "Waingankar Dignin",
-      description: "A charming café with delicious pastries and coffee",
+      description: "This is good still can be better",
       image: "/icons/Waingankar.png?height=200&width=300",
     },
    
